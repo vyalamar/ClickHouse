@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148">
+<style>text { font-family: ui-monospace, Consolas, monospace; } .title { font-family: system-ui, sans-serif; font-weight: 700; font-size: 18px; fill: #1a1a1a; } .sub { font-family: system-ui, sans-serif; font-size: 13px; fill: #555; } .lbl { font-size: 11px; fill: #111; pointer-events: none; }</style>
+<rect width="100%" height="100%" fill="#fafafa"/>
+<text x="600" y="28" text-anchor="middle" class="title">AFTER: SHA256 via ClickHouse Zero-Stall SHA-NI</text>
+<text x="600" y="48" text-anchor="middle" class="sub">Intel Core Ultra 5 225 (P-core) | toString(1000000000+number) | 57.77 M rows/s (2.64x faster, 4849 samples)</text>
+<g><title>all (4849 samples, 100.0%)</title><rect x="16.0" y="104.0" width="1167.5" height="19" rx="2" fill="#cbd5e1" stroke="#fff" stroke-width="0.5"/><text x="20.0" y="117.5" class="lbl">all</text></g>
+<g><title>worker_thread (4849 samples, 100.0%)</title><rect x="16.0" y="84.0" width="1167.5" height="19" rx="2" fill="rgb(241,163,63)" stroke="#fff" stroke-width="0.5"/><text x="20.0" y="97.5" class="lbl">worker_thread</text></g>
+<g><title>profile_flamegraph!DB::TargetSpecific::x86_64_sha::FunctionSHA256Impl::executeImpl (4568 samples, 94.2%)</title><rect x="16.0" y="64.0" width="1099.8" height="19" rx="2" fill="#2b9348" stroke="#fff" stroke-width="0.5"/><text x="20.0" y="77.5" class="lbl">profile_flamegraph!DB::TargetSpecific::x86_64_sha::FunctionSHA256Impl::executeImpl</text></g>
+</svg>
